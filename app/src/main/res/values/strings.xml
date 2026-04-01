@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">汉字识别</string>
+    <string name="input_hint">请输入要查找的汉字</string>
+    <string name="take_photo">拍照</string>
+    <string name="retake">重新拍摄</string>
+    <string name="no_text_found">未找到匹配的文字</string>
+    <string name="found_count">找到 %d 处匹配</string>
+    <string name="camera_permission_required">需要相机权限</string>
+    <string name="grant_permission">授予权限</string>
+</resources>
